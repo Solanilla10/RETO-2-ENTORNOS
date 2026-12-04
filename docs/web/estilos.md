@@ -1,31 +1,35 @@
 # Estilos de la web
 
-<!-- LAB 04: sustituid lo que está entre < > y los ejemplos, y borrad estos comentarios. -->
-
 ## Archivos CSS y orden de carga
 
-1. `<css/estilos.css>`: <variables, estilos base y componentes comunes>
-2. `<css/...>`: <...>
+Actualmente, el proyecto no contiene archivos CSS externos.
+
+Por tanto, no hay hojas de estilo externas ni un orden de carga definido.
 
 ## Variables
 
+Actualmente no hay variables CSS definidas.
+
 | Variable | Valor | Uso |
-| --- | --- | --- |
-| `--color-principal` | `<#1e5aa8>` | <Botones, enlaces, cabecera> |
-| `--color-texto` | `<#222222>` | <Texto general> |
+|---|---|---|
+| No existen | - | - |
 
 ## Clases reutilizables
 
+Actualmente no hay clases CSS reutilizables documentadas.
+
 | Clase | Dónde se usa | Qué hace |
-| --- | --- | --- |
-| `.menu-principal` | <Todas las páginas> | <Menú horizontal; en columna en móvil> |
+|---|---|---|
+| No existen | - | - |
 
 ## Diseño adaptable
 
+Actualmente no hay media queries documentadas para adaptar la web a diferentes tamaños de pantalla.
+
 | Media query | Qué cambia |
-| --- | --- |
-| `max-width: 600px` | <Menú en columna> |
+|---|---|
+| No existen | - |
 
 ## Cómo modificar los estilos sin romper la web
 
-<Pasos concretos. Ejemplo: para cambiar el color principal, editar solo --color-principal en :root; no escribir colores sueltos en otras reglas.>
+Actualmente no hay archivos CSS externos que modificar. Si se incorporan en el futuro, se deberán documentar sus archivos, variables, clases reutilizables y media queries.
