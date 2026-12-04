@@ -2,7 +2,7 @@
 
 ## Archivos CSS y orden de carga
 
-1. `Css final.css` (raíz del repositorio): estilos base, cabecera, botones, menú, contenido, tarjetas, preguntas desplegables, formularios, pie de página y diseño adaptable.
+1. `estilos.css` (raíz del repositorio): estilos base, cabecera, botones, menú, contenido, tarjetas, preguntas desplegables, formularios, pie de página y diseño adaptable.
 
 Es el único archivo CSS del repositorio. Dentro de él, las media queries van al final para sobrescribir los estilos generales.
 
