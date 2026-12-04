@@ -1,46 +1,51 @@
 # Estructura de la web
 
-<!-- LAB 04: sustituid lo que está entre < > y los ejemplos, y borrad estos comentarios. -->
-
 ## Guía rápida
 
-- **Ver la web:** abrir `web/index.html` en el navegador, o usar la extensión Live Server de VS Code.
-- **Cambiar colores y tipografía:** variables de `:root` en `<web/css/estilos.css>` (ver [estilos.md](estilos.md)).
-- **Añadir una página:** <crearla a partir de ... y añadir su enlace al menú de todas las páginas>.
+- **Ver la web:** abrir `index.html` (raíz del repositorio) en el navegador, o usar la extensión Live Server de VS Code.
+- **Cambiar colores y tipografía:** editar `estilos.css`. Para el color principal, buscar `#a63d00` y revisar sus apariciones; para la tipografía, cambiar `font-family` (ver [estilos.md](estilos.md)).
+- **Añadir una página:** crearla a partir de `index.html` y añadir su enlace al menú. Los enlaces a secciones deben ser como `index.html#cursos`.
 
 ## Mapa de navegación
 
-<!-- Lista anidada o diagrama Mermaid. Sustituid el ejemplo. -->
-
 ```mermaid
 flowchart LR
-    index[index.html] --> catalogo[catalogo.html]
-    index --> contacto[contacto.html]
-    catalogo --> detalle[detalle.html]
-    detalle --> reserva[reserva.html]
+    index[index.html] --> cursos["#cursos"]
+    index --> ayuda["#ayuda"]
+    index --> registro["#registro"]
+    index --> login["#login"]
+    cursos --> login
+    registro --> login
+    login --> registro
 ```
 
 ## Páginas
 
 | Archivo | Finalidad | Se llega desde |
 | --- | --- | --- |
-| index.html | <Portada y acceso a las secciones> | <Todas (logo y menú)> |
-| <contacto.html> | <Formulario de contacto> | <Menú principal> |
+| `index.html` | Presentar AEK, sus cursos, la ayuda, el registro y el inicio de sesión | Es la página de entrada |
 
 ## Bloques comunes
 
-- **Cabecera:** <logo + `nav.menu-principal`>
-- **Pie:** <datos de contacto y enlaces legales>
+- **Cabecera:** logo, nombre, lema y botones "Ver cursos" y "Registrarse".
+- **Menú:** Cursos, Ayuda, Registrarse e Iniciar sesión.
+- **Pie:** derechos reservados, correo y teléfono de contacto.
 
 ## Componentes importantes por página
 
-<Solo lo que necesita explicación: tablas dinámicas, galerías, formularios complejos…>
+- **Catálogo:** seis cursos, de A1 a C2, con botón "Apuntarme".
+- **Preguntas frecuentes:** tres desplegables.
+- **Formularios:** registro e inicio de sesión; todavía no guardan datos.
 
 ## Formularios
 
 | Página | Campo | Tipo HTML | Dato del RETO (tabla.columna o clase) |
 | --- | --- | --- | --- |
-| <contacto.html> | <email> | <email, required> | <usuario.email> |
+| index.html (registro) | Nombre | text | Alumno.nombre |
+| index.html (registro) | Correo electrónico | email | Pendiente: no existe columna en la BD |
+| index.html (registro) | Contraseña | password | Pendiente: no existe columna en la BD |
+| index.html (login) | Correo electrónico | email | Pendiente: no existe columna en la BD |
+| index.html (login) | Contraseña | password | Pendiente: no existe columna en la BD |
 
 ## Accesibilidad y validación
 
