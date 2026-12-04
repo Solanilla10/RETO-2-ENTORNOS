@@ -44,11 +44,29 @@ flowchart LR
 
 ## Accesibilidad y validación
 
-| Comprobación | Estado | Observaciones |
-| --- | --- | --- |
-| `lang` en `<html>` | <Sí / No> | |
-| `alt` en todas las imágenes | <Sí / No> | |
-| `<label>` en todos los campos | <Sí / No> | |
-| Un solo `<h1>` por página | <Sí / No> | |
-| Validador W3C sin errores | <Sí / No> | <Errores pendientes → pendientes.md> |
-| Lighthouse, accesibilidad | <0-100> | <Página analizada> |
+- El idioma de la página está definido mediante `lang="es"`.
+- La imagen del logo tiene texto alternativo (alt).
+- Todos los campos de los formularios tienen etiquetas (label).
+- La página contiene un único h1.
+- Se ha mejorado el contraste de los enlaces de los formularios.
+- Se ha comprobado el diseño adaptable en una pantalla de 400 x 845 píxeles.
+- Los enlaces internos tienen sus secciones correspondientes.
+
+### Validador W3C
+
+- Resultado inicial: 1 error y 0 avisos.
+- Error: espacio en el nombre del archivo CSS.
+- Solución: cambiar el nombre a estilos.css y actualizar el HTML.
+- Resultado final: 0 errores y 0 avisos.
+
+### Lighthouse
+
+- Puntuación inicial de accesibilidad: 94/100.
+- Problema: contraste insuficiente en los enlaces de los formularios.
+- Solución: utilizar un color naranja más oscuro.
+- Puntuación final de accesibilidad: 100/100.
+
+### Aspectos pendientes
+
+- Solucionar la visualización del logo de AEK.
+- Completar las comprobaciones manuales de accesibilidad y navegación.
