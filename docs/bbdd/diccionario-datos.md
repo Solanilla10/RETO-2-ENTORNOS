@@ -66,4 +66,4 @@ Guarda los cursos registradas en la aplicación.
 | nota | DECIMAL(4,2) | Si | | CHECK (nota BETWEEN 0 AND 10) | Nota |
 | asistencia | BOOLEAN | No | | DEFAULT TRUE | Asistencia |
 | observaciones | VARCHAR(255) | Si | | | Observaciones |
-| id_alumno | INT | No | FK | | Identificador |
+| id_alumno | INT | No | FK| | Identificador |
