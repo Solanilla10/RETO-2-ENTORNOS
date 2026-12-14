@@ -10,7 +10,7 @@ import java.util.Objects;
  * Un usuario puede realizar múltiples reservas y una pista puede recibir múltiples
  * reservas en distintas fechas u horas.
  *
- * @author Tu Nombre
+ * @author Equipo AEK (Unax Villaseca, Kerman Solana y Oihan Callao)
  * @version 1.0
  */
 public class Reserva {

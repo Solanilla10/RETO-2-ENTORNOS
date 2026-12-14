@@ -14,7 +14,7 @@ import java.util.Scanner;
  * Punto de entrada y controlador de la interfaz de consola para la aplicación
  * de gestión y reserva de pistas del polideportivo.
  *
- * @author Tu Nombre
+ * @author Equipo AEK (Unax Villaseca, Kerman Solana y Oihan Callao)
  * @version 1.0
  */
 public class Main {

@@ -10,7 +10,7 @@ import java.util.List;
  * <p>
  * Solo permite una sesión iniciada simultáneamente y almacena los datos en memoria.
  *
- * @author Tu Nombre
+ * @author Equipo AEK (Unax Villaseca, Kerman Solana y Oihan Callao)
  * @version 1.0
  */
 public class GestorUsuarios {

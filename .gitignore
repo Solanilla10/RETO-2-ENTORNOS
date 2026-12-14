@@ -14,6 +14,5 @@ out/
 .DS_Store
 Thumbs.db
 
-# Javadoc generado (se regenera; ver docs/programacion/README.md)
-# Si el profesor pide subirlo al repositorio, borrad la línea siguiente.
-docs/programacion/javadoc/
+# Javadoc generado: SÍ se sube al repositorio (docs/programacion/javadoc/)
+# para poder consultarlo sin generarlo. Ver docs/programacion/README.md.

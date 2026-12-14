@@ -8,7 +8,7 @@ import java.util.Scanner;
 /**
  * Utilidad para leer y validar datos introducidos por el usuario a través de la consola.
  *
- * @author Tu Nombre
+ * @author Equipo AEK (Unax Villaseca, Kerman Solana y Oihan Callao)
  * @version 1.0
  */
 public final class Teclado {
