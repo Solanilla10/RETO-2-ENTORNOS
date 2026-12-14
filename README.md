@@ -2,11 +2,11 @@
 
 ## Descripción del proyecto
 
-AEK es una academia de euskera que hoy gestiona a mano sus cursos, grupos, profesorado, matrículas y el seguimiento de su alumnado. Este proyecto le da una solución informática para organizar esa información y permitir que el alumnado consulte los cursos y se registre por internet.
+AEK es una academia de euskera que lleva a mano los cursos, los grupos, los profesores, las matrículas y las notas de los alumnos. Con este proyecto queremos que tenga todo eso organizado en un programa, y que los alumnos puedan ver los cursos y registrarse desde la web.
 
-Tiene tres partes: una **base de datos MySQL** con los datos de la academia, una **web en HTML y CSS** con los cursos y los formularios de registro e inicio de sesión, y una **aplicación Java** de consola.
+El proyecto tiene tres partes: la base de datos en MySQL, la web en HTML y CSS, y una aplicación Java de consola.
 
-> **Nota sobre la parte Java:** para documentar con Javadoc (LAB 02) se ha usado el proyecto de ejemplo del polideportivo que se facilitó en clase, porque la aplicación de la academia todavía no tenía clases suficientes. Por eso sus clases son `Usuario`, `Pista` y `Reserva`. Adaptarla a la academia es un pendiente (P-03 en [pendientes](docs/pendientes.md)).
+> **Ojo con la parte de Java:** para el LAB 02 (Javadoc) usamos el proyecto de ejemplo del polideportivo que nos pasaron en clase, porque nuestra aplicación todavía no tenía clases suficientes. Por eso las clases son `Usuario`, `Pista` y `Reserva`. Pasarla a la academia lo tenemos apuntado como pendiente (P-03 en [pendientes](docs/pendientes.md)).
 
 ## Equipo
 
@@ -38,30 +38,30 @@ Tiene tres partes: una **base de datos MySQL** con los datos de la academia, una
 
 ## Cómo empezar
 
-### Requisitos
+### Qué hay que tener instalado
 
-| Herramienta | Versión | Para qué |
+| Programa | Versión | Para qué |
 | --- | --- | --- |
-| JDK | 21 o superior (el Javadoc se generó con JDK 25) | Compilar y ejecutar la aplicación Java y generar el Javadoc. |
-| Eclipse IDE | 2024-03 o superior | Abrir el proyecto Java (opcional: también se puede compilar con `javac`). |
-| MySQL Server + MySQL Workbench | 8.0.16 o superior | Crear la base de datos `aek` (desde la 8.0.16 se comprueban las restricciones `CHECK`). |
-| Conector JDBC (MySQL Connector/J) | 8.x | Todavía no se usa: hará falta cuando Java se conecte a MySQL (P-01 en [pendientes](docs/pendientes.md)). |
-| Navegador web | Chrome, Firefox o Edge actualizados | Ver la web. |
+| JDK | 21 o más nuevo (el Javadoc lo generamos con el 25) | Compilar y ejecutar el Java y generar el Javadoc. |
+| Eclipse | 2024-03 o más nuevo | Abrir el proyecto Java. También se puede compilar con `javac` sin Eclipse. |
+| MySQL Server y MySQL Workbench | 8.0.16 o más nuevo | Crear la base de datos `aek`. Con versiones más viejas no se comprueban los `CHECK`. |
+| MySQL Connector/J (JDBC) | 8.x | De momento no hace falta. Lo necesitaremos cuando conectemos Java con MySQL (P-01 en [pendientes](docs/pendientes.md)). |
+| Navegador | Chrome, Firefox o Edge | Ver la web. |
 
-### Orden de puesta en marcha
+### En qué orden ponerlo en marcha
 
-1. **Base de datos:** crearla con los scripts de `bbdd/sql/` siguiendo la [guía de reconstrucción](docs/bbdd/README.md).
-2. **Aplicación Java:** en Eclipse, *File → New → Java Project*, desmarcar *Use default location* y elegir la carpeta `programacion/`; ejecutar `com.reto.app.Main`. Desde la terminal:
+1. **Base de datos:** se crea con los scripts de `bbdd/sql/`. Los pasos están en la [guía de la base de datos](docs/bbdd/README.md).
+2. **Aplicación Java:** en Eclipse, *File → New → Java Project*, quitar *Use default location*, elegir la carpeta `programacion/` y ejecutar `com.reto.app.Main`. Desde la terminal sería así:
 
    ```bash
    javac -d out $(find programacion/src -name "*.java")
    java -cp out com.reto.app.Main
    ```
 
-3. **Web:** abrir `web/index.html` en el navegador o con la extensión *Live Server* de VS Code.
+3. **Web:** abrir `web/index.html` en el navegador, o con Live Server en VS Code.
 
-### Dependencias entre partes
+### Qué depende de qué
 
-- Hoy las tres partes funcionan **por separado**: la aplicación Java guarda los datos en memoria y la web no envía los formularios.
-- Cuando estén conectadas, la aplicación Java necesitará la base de datos `aek` creada y el conector JDBC, y los formularios de la web enviarán los datos a Java.
-- `web/index.html` necesita `web/estilos.css` en la misma carpeta para verse con su diseño.
+- Ahora mismo cada parte funciona por su cuenta: el Java guarda los datos en memoria y los formularios de la web no envían nada.
+- Cuando las conectemos, el Java va a necesitar la base de datos `aek` creada y el conector JDBC, y la web le mandará los datos al Java.
+- `web/index.html` tiene que estar en la misma carpeta que `web/estilos.css`, si no la web sale sin estilos.

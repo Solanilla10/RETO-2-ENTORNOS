@@ -19,18 +19,18 @@ SEGUIMIENTO (id_seguimiento PK, fecha, nota, asistencia, observaciones,
 
 ## Relaciones
 
-| Relación | Cardinalidad | Lectura en los dos sentidos | Al borrar |
+| Relación | Cardinalidad | Cómo se lee | Qué pasa al borrar |
 | --- | --- | --- | --- |
-| CURSO – GRUPO | 1:N | Un curso tiene 0 o muchos grupos; cada grupo pertenece a un solo curso. | `ON DELETE RESTRICT`: no se puede borrar un curso que tiene grupos. |
-| PROFESOR – GRUPO | 1:N | Un profesor imparte 0 o muchos grupos; cada grupo lo imparte un solo profesor. | `ON DELETE RESTRICT`: no se puede borrar un profesor que imparte grupos. |
-| ALUMNO – GRUPO (a través de MATRICULA) | N:M | Un alumno se matricula en 1 o muchos grupos; en un grupo hay 0 o muchos alumnos. | Al borrar un alumno se borran sus matrículas (`CASCADE`); no se puede borrar un grupo con matrículas (`RESTRICT`). |
-| ALUMNO – SEGUIMIENTO | 1:N | Un alumno tiene 0 o muchos registros de seguimiento; cada registro es de un solo alumno. | `ON DELETE CASCADE`: al borrar un alumno se borra su seguimiento. |
+| CURSO – GRUPO | 1:N | Un curso puede tener varios grupos (o ninguno) y cada grupo es de un solo curso. | `ON DELETE RESTRICT`: no deja borrar un curso que tenga grupos. |
+| PROFESOR – GRUPO | 1:N | Un profesor da clase a varios grupos (o a ninguno) y cada grupo tiene un solo profesor. | `ON DELETE RESTRICT`: no deja borrar un profesor que tenga grupos. |
+| ALUMNO – GRUPO (con MATRICULA) | N:M | Un alumno se puede matricular en uno o varios grupos, y en un grupo puede haber muchos alumnos. | Si se borra un alumno se borran sus matrículas (`CASCADE`). Un grupo con alumnos matriculados no se puede borrar (`RESTRICT`). |
+| ALUMNO – SEGUIMIENTO | 1:N | Un alumno puede tener muchos registros de seguimiento y cada registro es de un solo alumno. | `ON DELETE CASCADE`: si se borra el alumno se borra su seguimiento. |
 
-## Transformación desde el modelo E-R
+## Paso del modelo E-R al relacional
 
-La relación «se matricula» entre ALUMNO y GRUPO es N:M, así que se convierte en la tabla intermedia `MATRICULA`, que guarda las dos claves foráneas y los datos propios de la matrícula (preferencias y necesidades). La restricción `UNIQUE (id_alumno, id_grupo)` impide que el mismo alumno se matricule dos veces en el mismo grupo.
+La relación «se matricula» entre ALUMNO y GRUPO es N:M, así que la convertimos en la tabla `MATRICULA`. Guarda las dos claves foráneas y además las preferencias y necesidades de cada matrícula. Le pusimos `UNIQUE (id_alumno, id_grupo)` para que un alumno no se pueda matricular dos veces en el mismo grupo.
 
-Las relaciones 1:N (CURSO–GRUPO, PROFESOR–GRUPO y ALUMNO–SEGUIMIENTO) se resuelven poniendo la clave foránea en la tabla del lado N.
+En las relaciones 1:N (CURSO–GRUPO, PROFESOR–GRUPO y ALUMNO–SEGUIMIENTO) la clave foránea va en la tabla del lado N.
 
 ## Diagrama E-R
 
