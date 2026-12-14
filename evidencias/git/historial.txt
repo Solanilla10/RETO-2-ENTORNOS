@@ -1,0 +1,40 @@
+*   9d4e8cc Merge pull request #3 from Solanilla10/docs/web
+|\  
+| * 05dce2d docs: borrar web/css/.gitkeep (la carpeta ya no hace falta)
+| * 5beabd9 docs: borrar estructura.md duplicado de la raíz (el válido está en docs/web/)
+| * ce8a48a docs: quitar estilos.css de la raíz (ahora está en web/)
+| * d5a8e5e docs: quitar index.html de la raíz (ahora está en web/)
+| * a529bc7 docs: mover la web a web/ y completar README, guía de la web y trazabilidad
+* |   b86d4f6 Merge pull request #2 from Solanilla10/docs/java
+|\ \  
+| * | 07e3d8a docs: completar README de programación, decisiones técnicas y autores del Javadoc
+| |/  
+* |   c6c69e1 Merge pull request #1 from Solanilla10/docs/bbdd
+|\ \  
+| |/  
+|/|   
+| * 5a12942 docs: borrar README ENTORNOS BDDD.md duplicado de la base de datos
+| * 788e859 docs: añadir esquema SQL real, datos de prueba y guía de reconstrucción
+|/  
+*   93f5b1b Merge branch 'main' of https://github.com/Solanilla10/RETO-2-ENTORNOS
+|\  
+| * 5207098 docs: añadir trazabilidad del registro de alumno
+| * ceb0789 LAB 05: clasificar pendientes
+* | bf7d31c docs: añadir HTML generado de Javadoc
+* | 7c529ca LAB 02 entregado
+|/  
+* 93d8901 docs: completar estructura de la web
+* b3a2f62 docs: completar estructura y actualizar nombre del CSS
+*   f89e09f Merge branch 'main' of https://github.com/Solanilla10/RETO-2-ENTORNOS
+|\  
+| * 7eacae6 LAB 04: accesibilidad y validacion web
+* | a356ef0 Lab 3 completo
+|/  
+* 8f1c4e0 Lab 4: Documentacion de estructura web
+* 2fe9571 Completar documentacion de estilos CSS
+* cd71c5c Documentar estilos CSS del proyecto
+* 1b9fcb1 Subida de index.html y estilos CSS de la web
+* b2ce669 Completar diccionario de datos LAB 03
+* d985bfc docs: organizar repositorio y completar README
+* 555bfe1 Add files via upload
+* ac67681 Initial commit
