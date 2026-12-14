@@ -1,16 +1,15 @@
 # Trazabilidad de una funcionalidad
 
-<!-- LAB 05: elegid una funcionalidad completa del RETO y usad nombres reales
-     que existan en el código, la base de datos y la web. El ejemplo es orientativo. -->
-
 **Funcionalidad:** registro de un nuevo alumno
 
 | Capa | Elemento | Detalle |
 | --- | --- | --- |
-| Web | `index.html`, sección `#registro` | Formulario "Crear cuenta" con nombre, correo electrónico y contraseña. Todavía no envía ni guarda los datos |
-| Java | Pendiente: todavía no hay clase en `programacion/src/` | Tendrá que validar los datos y guardar el alumno en la base de datos |
-| BBDD | tabla `Alumno` | Columnas `id_alumno` (PK, AUTO_INCREMENT), `nombre`, `apellido` y `telefono`. No hay columnas para el correo ni la contraseña, y el script `01-esquema.sql` todavía no crea la tabla |
+| Web | `web/index.html`, sección `#registro` | Formulario «Crear cuenta» con nombre, correo electrónico y contraseña. Todavía no envía ni guarda los datos. |
+| Java | `GestorUsuarios.registrarUsuario(String nombre, String contrasena)` | Devuelve `false` si el nombre ya existe o se ha llegado al máximo de 50 usuarios, y lanza `IllegalArgumentException` si el nombre está vacío o la contraseña tiene menos de 4 caracteres. Devuelve `true` si registra al usuario. Hoy guarda los datos en una lista en memoria (proyecto de ejemplo del polideportivo). |
+| BBDD | tabla `alumno` | Columnas `id_alumno` (PK, AUTO_INCREMENT), `nombre` (NOT NULL), `apellido` (NOT NULL) y `telefono`. No hay columnas para el correo ni la contraseña. |
 
 ## Recorrido
 
-<La persona abre `index.html`, va a la sección `#registro` y rellena el formulario con su nombre, correo y contraseña. Está previsto que una clase Java valide los datos y guarde el alumno en la tabla `Alumno`; si faltan datos obligatorios, no debería guardarse y se mostraría un error. Actualmente el recorrido no está completo: el formulario no envía los datos, no hay clase Java y la tabla no está creada en el script SQL. Además, el formulario no pide apellido, que es obligatorio en `Alumno`, ni la tabla tiene columnas para el correo y la contraseña.>
+La persona abre `web/index.html`, va a la sección `#registro` y rellena su nombre, correo y contraseña. Está previsto que el formulario envíe los datos a `GestorUsuarios.registrarUsuario`, que valida que el nombre no esté repetido y que la contraseña sea válida, y que después se inserte una fila en la tabla `alumno`; si el nombre ya existe el método devuelve `false`, y si los datos no son válidos lanza una excepción, y en ambos casos se mostraría un error.
+
+Hoy el recorrido está incompleto: el formulario no envía los datos (P-04), `GestorUsuarios` guarda en memoria y no en MySQL (P-01), la tabla `alumno` no tiene `email` ni `contrasena` (P-05) y el formulario no pide el apellido, que es obligatorio (P-06). Ver [pendientes](pendientes.md).

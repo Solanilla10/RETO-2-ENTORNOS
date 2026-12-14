@@ -2,8 +2,8 @@
 
 ## Guía rápida
 
-- **Ver la web:** abrir `index.html` (raíz del repositorio) en el navegador, o usar la extensión Live Server de VS Code.
-- **Cambiar colores y tipografía:** editar `estilos.css`. Para el color principal, buscar `#a63d00` y revisar sus apariciones; para la tipografía, cambiar `font-family` (ver [estilos.md](estilos.md)).
+- **Ver la web:** abrir `web/index.html` en el navegador, o usar la extensión Live Server de VS Code.
+- **Cambiar colores y tipografía:** editar `web/estilos.css`. Para el color principal, buscar `#a63d00` y revisar sus apariciones; para la tipografía, cambiar `font-family` (ver [estilos.md](estilos.md)).
 - **Añadir una página:** crearla a partir de `index.html` y añadir su enlace al menú. Los enlaces a secciones deben ser como `index.html#cursos`.
 
 ## Mapa de navegación
