@@ -5,7 +5,7 @@ import java.util.Locale;
 /**
  * Representa una instalación deportiva disponible para reservar en el polideportivo.
  *
- * @author Tu Nombre
+ * @author Equipo AEK (Unax Villaseca, Kerman Solana y Oihan Callao)
  * @version 1.0
  */
 public class Pista {

@@ -13,7 +13,7 @@ import java.util.List;
  * Gestiona el catálogo de pistas deportivas y las operaciones de consulta,
  * creación y cancelación de reservas en memoria.
  *
- * @author Tu Nombre
+ * @author Equipo AEK (Unax Villaseca, Kerman Solana y Oihan Callao)
  * @version 1.0
  */
 public class GestorReservas {
